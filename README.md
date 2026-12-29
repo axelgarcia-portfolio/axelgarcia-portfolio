@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I’m Axel Garcia
 
-<!--
-**axelgarcia-portfolio/axelgarcia-portfolio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a business student interested in data analytics, product development, and business operations.
 
-Here are some ideas to get you started:
+Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* SQL and database analysis
+* Python and data cleaning
+* Excel and Tableau
+* Business and process analysis
+
+Current Projects
+
+* Health Insurance Premium Analysis — Exploring public healthcare marketplace data to understand premium differences across age groups, states, and plan categories.
+* DinnerPal — Developing a personalized meal-planning application.
+
+Tools
+
+SQL | Python | Excel | Tableau | MySQL | GitHub
+
+I’m focused on building practical skills and creating projects that solve real business problems.
