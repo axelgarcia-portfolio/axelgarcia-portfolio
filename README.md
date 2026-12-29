@@ -16,6 +16,6 @@ Current Projects
 
 Tools
 
-SQL | Python | Excel | Tableau | MySQL | GitHub
+SQL | Python | Excel | Tableau 
 
 I’m focused on building practical skills and creating projects that solve real business problems.
